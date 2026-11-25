@@ -1,0 +1,24 @@
+# Ambiente virtual e caches do Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Variáveis de ambiente e tokens
+.env
+
+# Artefatos pesados (modelos, checkpoints e datasets baixados)
+outputs/
+runs/
+data/raw/*
+*.safetensors
+*.bin
+*.gguf
+
+# Arquivos do macOS
+.DS_Store
