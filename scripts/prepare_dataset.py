@@ -45,7 +45,6 @@ def main():
     # Cria diretório de saída
     OUTPUT_PATH.mkdir(parents=True, exist_ok=True)
     print("\nSALVANDO ARQUIVOS")
-
     for name, split in splits.items():
         output_file = OUTPUT_PATH / f"{name}.jsonl"
         split.to_json(output_file, orient="records", lines=True,force_ascii=False)
