@@ -10,3 +10,20 @@ dataset:
   validation_split: 0.1
   test_split: 0.1
   seed: 42
+
+# LoRA training configuration
+training:
+  fine_tune_type: "lora"
+  batch_size: 2 # quantidade de amostras processadas por lote
+  iters: 200
+  learning_rate: 0.00001 
+  num_layers: 8
+  max_seq_length: 1024 # comprimento máximo da sequência de entrada
+
+  steps_per_report: 10 # quantidade de passos entre cada relatório de progresso
+  steps_per_eval: 25 # quantidade de passos entre cada avaliação do modelo
+  val_batches: 5 # quantidade de lotes de validação a serem usados durante a avaliação
+
+  save_every: 50
+  seed: 42 # semente para reprodutibilidade
+  grad_checkpoint: true
