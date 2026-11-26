@@ -11,14 +11,25 @@ build/
 
 # Variáveis de ambiente e tokens
 .env
+.env.*
+!.env.example
 
-# Artefatos pesados (modelos, checkpoints e datasets baixados)
+# Modelos e checkpoints
+models/
+adapters/
 outputs/
 runs/
-data/raw/*
 *.safetensors
 *.bin
 *.gguf
+
+# Datasets originais e processados
+data/raw/
+data/processed/
+
+# Logs e resultados de treinamento
+*.log
+*.mlx_data
 
 # Arquivos do macOS
 .DS_Store
