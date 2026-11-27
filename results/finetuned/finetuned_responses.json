@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "category": "personagens",
+        "question": "Quem é Geralt de Rivia?",
+        "response": "Geralt de Rivia é o principal protagonista principal do jogo. É um personagem de personagem de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rastreiro de rast"
+    },
+    {
+        "id": 2,
+        "category": "personagens",
+        "question": "Qual é a relação entre Geralt e Ciri?",
+        "response": "Geralt é o principal protagonista de \"The Witcher 3: Wild Hunt\", e Ciri é uma das suas versões de personagens. A relação entre os dois personagens é marcada por uma combinação de amizade, amargura e conexão emocional."
+    },
+    {
+        "id": 3,
+        "category": "personagens",
+        "question": "Quem é Yennefer de Vengerberg?",
+        "response": "Yennefer de Vengerberg é uma das mais conhecidas e memoráveis criaturas de Geralt. É uma das criaturas mais importantes do jogo, com uma história de amor e amor mútuo."
+    },
+    {
+        "id": 4,
+        "category": "lore",
+        "question": "O que é a Caçada Selvagem?",
+        "response": "A Caçada Selvagem é uma das praias de risco mais importantes do mundo, onde os jogadores podem explorar a natureza em busca de rastros de passos, descobertas de criaturas e confrontos."
+    },
+    {
+        "id": 5,
+        "category": "mecanicas",
+        "question": "Para que servem os sinais dos bruxos?",
+        "response": "Os sinais dos bruxos são usados para identificar o que está acontecendo ao redor do campo. A comunidade de bruxos tem uma cultura de comunicação e interação que permite que os sinais sejam interpretados de forma mais precisa."
+    },
+    {
+        "id": 6,
+        "category": "mecanicas",
+        "question": "Como funcionam as poções dos bruxos?",
+        "response": "Bruxos têm poções de combate, que são consumidas por todos os bruxos. As poções são usadas para combatê-lo, e são consumidas de forma específica."
+    },
+    {
+        "id": 7,
+        "category": "faccoes",
+        "question": "O que caracteriza a Escola do Lobo?",
+        "response": "A escola do lobo tem uma história de origem que se relaciona com a cultura local e a trama de Geralt. A escola tem uma história de origem que se relaciona com a cultura local e a trama de Geralt."
+    },
+    {
+        "id": 8,
+        "category": "gwent",
+        "question": "Como funciona o jogo de Gwent?",
+        "response": "O jogo de Gwent tem uma estrutura narrativa baseada em uma série de eventos que ocorrem em uma cidade específica. A narrativa começa com uma situação de suspense, onde o jogador investiga o que está acontecendo em uma cidade específica. O jogo tem uma sequência de eventos que revelam a história principal, com a narrativa sendo contada de forma lógica."
+    },
+    {
+        "id": 9,
+        "category": "missoes",
+        "question": "Quem é o Barão Sangrento?",
+        "response": "O Barão Sangrento é um dos personagens mais importantes do jogo, com histórico histórico e influência cultural. A história de seu desenvolvimento é uma das mais importantes da série."
+    },
+    {
+        "id": 10,
+        "category": "locais",
+        "question": "O que caracteriza as Ilhas Skellige?",
+        "response": "As Ilhas Skellige são uma série de ilhas que se encontram na Baía de Skellige, na região de Norvegia. As Ilhas são conhecidas por suas montanhas e suas criaturas de magia."
+    }
+]
