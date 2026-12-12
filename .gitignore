@@ -1,15 +1,18 @@
-# Ambiente virtual e caches do Python
+# Ambientes virtuais
 .venv/
+.venv-full/
+venv/
+env/
+
+# Python
 __pycache__/
 *.py[cod]
-*$py.class
-.pytest_cache/
-.ruff_cache/
 *.egg-info/
-dist/
-build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
-# Variáveis de ambiente e tokens
+# Configurações locais
 .env
 .env.*
 !.env.example
@@ -17,19 +20,21 @@ build/
 # Modelos e checkpoints
 models/
 adapters/
-outputs/
 runs/
-*.safetensors
-*.bin
-*.gguf
+outputs/
+checkpoints/
 
-# Datasets originais e processados
+# Dados locais
 data/raw/
 data/processed/
 
-# Logs e resultados de treinamento
+# Logs
+logs/
 *.log
-*.mlx_data
 
-# Arquivos do macOS
+# Hugging Face
+.cache/
+huggingface_cache/
+
+# Sistema operacional
 .DS_Store
