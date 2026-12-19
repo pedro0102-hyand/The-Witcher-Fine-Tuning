@@ -1,13 +1,19 @@
-# Core - Apple Silicon / MLX
+# Baseline LoRA/SFT - Apple Silicon / MLX
 mlx==0.32.5
 mlx-metal==0.32.5
 mlx-lm[train]==0.32.2
 
-# Dataset e processamento
-datasets
-huggingface-hub
-pandas
-numpy
+# Treino definitivo - PyTorch / Transformers / TRL
+torch==2.15.0
+transformers @ git+https://github.com/huggingface/transformers.git@228fb4590c2bb124b01671631881fe1e2b120884
+trl==1.20.0
+accelerate==1.16.0
 
-# Testes
+# Dataset e configuração
+datasets==5.2.0
+huggingface_hub==2.7.0
+numpy==2.5.5
+PyYAML==6.0.4
+
+# Testes e validação
 pytest
