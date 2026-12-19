@@ -1,4 +1,3 @@
-
 from transformers import AutoTokenizer
 from datasets import load_from_disk
 
@@ -7,15 +6,12 @@ DATASET_PATH = "data/processed"
 
 print("Carregando tokenizer...")
 tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)
-
 print("Carregando dataset...")
 dataset = load_from_disk(DATASET_PATH)
-
 template = tokenizer.chat_template
 
 old_reasoning = r"""{{- '<|im_start|>' + message.role + '\n<think>\n' + reasoning_content + '\n</think>\n\n' + content }}"""
 new_reasoning = r"""{{- '<|im_start|>' + message.role + '\n<think>\n' + reasoning_content + '\n</think>\n\n' }}{% generation %}{{- content }}{{- '<|im_end|>' }}{% endgeneration %}{{- '\n' }}"""
-
 old_content = r"""{{- '<|im_start|>' + message.role + '\n' + content }}"""
 new_content = r"""{{- '<|im_start|>' + message.role + '\n' }}{% generation %}{{- content }}{{- '<|im_end|>' }}{% endgeneration %}{{- '\n' }}"""
 
@@ -27,9 +23,7 @@ if template.count(old_content) != 1:
 
 template = template.replace(old_reasoning, new_reasoning)
 template = template.replace(old_content, new_content)
-
 tokenizer.chat_template = template
-
 print("\nTemplate adaptado.")
 
 def validate_example(example):

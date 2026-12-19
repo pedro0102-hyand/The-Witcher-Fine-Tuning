@@ -6,9 +6,7 @@ DATASET_PATH = "data/processed"
 
 print("Carregando tokenizer...")
 tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)
-
 print("\nVerificando chat template...")
-
 template = tokenizer.chat_template
 
 if isinstance(template, dict):
@@ -16,10 +14,8 @@ if isinstance(template, dict):
 
 print("Possui marcador generation:", "{% generation" in template)
 print("Possui marcador endgeneration:", "{% endgeneration" in template)
-
 print("\nCarregando dataset...")
 dataset = load_from_disk(DATASET_PATH)
-
 example = dataset["train"][0]
 
 print("\nTestando máscara do assistente...")

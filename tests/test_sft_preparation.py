@@ -1,4 +1,3 @@
-
 import torch
 from datasets import load_from_disk
 from transformers import AutoTokenizer, Qwen3_5ForCausalLM
@@ -9,7 +8,6 @@ DATASET_PATH = "data/processed"
 
 print("Carregando tokenizer...")
 tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)
-
 print("Carregando dataset...")
 dataset = load_from_disk(DATASET_PATH)
 
